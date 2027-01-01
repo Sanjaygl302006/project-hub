@@ -4,9 +4,6 @@
 
 🌐 **Project Hub**: [https://sanjay-project-hub.vercel.app/](https://sanjay-project-hub.vercel.app/)  
 👤 **Portfolio**: [https://sanjaygl.vercel.app/](https://sanjaygl.vercel.app/)  
-📍 **Location**: Shimoga (Shivamogga), Karnataka, India  
-💬 **WhatsApp Direct**: [+91 8123981877](https://wa.me/918123981877)  
-✉️ **Email Direct**: [sanjaygl3006@gmail.com](mailto:sanjaygl3006@gmail.com)  
 
 ---
 
